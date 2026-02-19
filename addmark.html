@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmarker</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/stayle.css">
+</head>
+
+<body>
+    <!-- start navbar  -->
+    <header class="flex justify-between items-center lg:mx-50 lg:my-10 bg-[#F6F3EF] px-6 py-8 rounded rounded-[15px]">
+        <a href="">
+            <img src="./assets/images/LOGO.png" alt="">
+        </a>
+        <a href="./index.html" class=" relative flex">
+            <div
+                class="hidden flex justify-center items-center dotted absolute w-[25px] bg-[red] h-[25px] rounded-full translate-x-7  -translate-y-2">
+                <p class="font-[600] text-[18px] text-[white] count"></p>
+            </div>
+            <i class="fa-regular fa-bookmark text-[40px] "></i>
+        </a>
+    </header>
+    <!-- end navbar  -->
+    <!-- start hero section  -->
+    <section class="hero flex flex-col lg:flex-row justify-center items-center lg:mx-70 lg:my-30  mx-10 my-20 ">
+        <div class="image xl:block hidden ">
+            <img src="./assets/images/hero log.webp" alt="" class="w-[500px]">
+        </div>
+        <form action="" id="saveForm" class="flex flex-col justify-center  w-[60%] gap-8">
+            <h1 class="self-center xl:text-[50px] text-[40px] font-[600] text-[#25292C]">Save Everything</h1>
+            <div class="gap-1 url flex flex-col">
+                <label class="text-[24px] font-[600] text-[#25292C]" for="url">URL</label>
+                <input required
+                    class="rounded rounded-[15px] border border-[#BBD0FF] lg:px-4 lg:py-4 px-5 py-3 focus:outline-0 text-[18px]"
+                    type="url" id="url" placeholder="https://">
+            </div>
+            <div class="gap-1 Name flex flex-col"><label for="name"
+                    class="text-[24px] font-[600] text-[#25292C]">Name</label>
+                <input required
+                    class="name rounded rounded-[15px] border border-[#BBD0FF] lg:px-4 lg:py-4 px-5 py-3 focus:outline-0 text-[18px]"
+                    type="text" id="name" placeholder="Website Name">
+            </div>
+
+            <div class="radio flex gap-10">
+                <input
+                    class="appearance-none w-6 h-6 rounded-full border-5 border-[#D50D0D] checked:bg-[#D50D0D] cursor-pointer"
+                    type="radio" name="color" value="#D50D0D">
+                <input
+                    class="appearance-none w-6 h-6 rounded-full border-5 border-[#00B4D8] checked:bg-[#00B4D8] cursor-pointer"
+                    type="radio" name="color" value="#00B4D8">
+                <input
+                    class="appearance-none w-6 h-6 rounded-full border-5 border-[#F4C123] checked:bg-[#F4C123] cursor-pointer"
+                    type="radio" name="color" value="#F4C123">
+                <input
+                    class="appearance-none w-6 h-6 rounded-full border-5 border-[#1576D6] checked:bg-[#1576D6] cursor-pointer"
+                    type="radio" name="color" value="#1576D6">
+            </div>
+            <button type="submit"
+                class=" cursor-pointer bg-[#25292C] text-[#FFFFFC] text-[24px] font-[600] rounded rounded-[12px] py-4"
+                id="save">
+                Save
+            </button>
+        </form>
+    </section>
+    <!-- end hero section  -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

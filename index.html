@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmarker</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/stayle.css">
+</head>
+
+<body>
+    <!-- start navbar  -->
+    <header class="flex justify-between items-center lg:mx-50 lg:my-10 bg-[#F6F3EF] px-6 py-8 rounded rounded-[15px]">
+        <a href="">
+            <img src="./assets/images/LOGO.png" alt="">
+        </a>
+        <a href="./index.html" class=" relative flex">
+            <div
+                class="hidden flex justify-center items-center dotted absolute w-[25px] bg-[red] h-[25px] rounded-full translate-x-7  -translate-y-2">
+                <p class="font-[600] text-[18px] text-[white] count"></p>
+            </div>
+            <i class="fa-regular fa-bookmark text-[40px] "></i>
+        </a>
+    </header>
+    <!-- end navbar  -->
+    <!-- start hero section  -->
+    <section class="hero flex flex-col justify-between items-center lg:mx-70 lg:my-10 mx-10">
+        <!-- start buttons  -->
+        <form class="flex justify-between items-center w-[100%] gap-5 lg:py-3 py-6 ">
+            <a class="w-[50%] flex justify-between  items-center border border-[#6C757D] lg:px-6 lg:py-5 px-5 py-4 rounded rounded-[12px]"
+                href="addmark.html">
+                <P class="font-[500]">Add New URL</P>
+                <i class="fa-solid fa-plus text-[#00B4D8] text-[22px]"></i>
+            </a>
+            <div
+                class="search w-[50%] border flex gap-3 items-center  border-[#6C757D] lg:px-6 lg:py-4 px-5 py-3  rounded rounded-[12px] focus:border-[none] ">
+                <label for="search">
+                    <i class="fa-solid fa-magnifying-glass text-[#6C757D80] text-[24px]"></i>
+                </label>
+                <input name="search" type="search" placeholder="Search " id="search"
+                    class="text-[22px] focus:outline-0 w-[100%] ">
+            </div>
+        </form>
+        <!-- end buttons  -->
+        <!-- start marker  -->
+        <div class="links w-[100%] my-7 flex flex-col gap-3" >
+            <!-- <div class="link border rounded-[15px] flex items-center px-5 py-4">
+                <div class="col1 lg:w-[90%] w-[80%]">
+                    <div class=" flex items-center gap-3">
+                        <div class="CR w-[20px] h-[20px] bg-[red] rounded-[100%]"></div>
+                        <h1 class="text-[22px] font-[600]">linked in</h1>
+                    </div>
+                    <p class="text-[#6C757D]">https://www.linkedin.com/feed/</p>
+                </div>
+
+                <div class="col2 flex items-center justify-between text-[26px] text-[#00B4D8] lg:w-[10%] w-[20%]">
+                    <a href="" class="cursor-pointer">
+                        <i class="fa-solid fa-up-right-from-square"></i>
+                    </a>
+                    <button class="cursor-pointer">
+                        <i class="fa-regular fa-trash-can"></i>
+                    </button>
+                </div>
+            </div> -->
+        </div>
+        <!-- end marker  -->
+    </section>
+    <!-- end hero section  -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
